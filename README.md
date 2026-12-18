@@ -1,1 +1,1 @@
-![til](./assets/tulip-fields-windmill.gif)
+![](https://github.com/adriguada/adriguada/assets/tulip-fields-windmill.gif)
