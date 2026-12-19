@@ -1,1 +1,1 @@
-![gif](https://github.com/adriguada/adriguada/blob/main/assets/tulip-fields-windmill.gif)
+![gif](https://github.com/adriguada/adriguada/blob/main/assets/neofetch-adrian.png)
